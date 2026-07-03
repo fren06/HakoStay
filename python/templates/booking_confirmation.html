@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Confirmed | Hako Village</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f6f9;font-family:'Segoe UI',Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f9;padding:32px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:#1E3A5F;padding:32px 40px;text-align:center;">
+              <p style="margin:0;font-size:11px;color:#a8c4e0;letter-spacing:3px;text-transform:uppercase;">Hako Village, Educity</p>
+              <h1 style="margin:8px 0 0;font-size:28px;font-weight:700;color:#ffffff;letter-spacing:1px;">Hako Village</h1>
+              <div style="width:40px;height:3px;background:#E8651A;margin:12px auto 0;"></div>
+            </td>
+          </tr>
+
+          <!-- Booking confirmed badge -->
+          <tr>
+            <td style="background:#E8651A;padding:14px 40px;text-align:center;">
+              <p style="margin:0;font-size:13px;font-weight:600;color:#ffffff;letter-spacing:1px;text-transform:uppercase;">
+                &#10003;&nbsp; Booking Confirmed
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px 40px 32px;">
+              <p style="margin:0 0 8px;font-size:16px;color:#4a4a4a;">Dear <strong style="color:#1E3A5F;">{{guest_name}}</strong>,</p>
+              <p style="margin:0 0 28px;font-size:15px;color:#666;line-height:1.6;">
+                Thank you for choosing Hako Village. Your reservation has been confirmed and payment received. We look forward to welcoming you!
+              </p>
+
+              <!-- Booking details card -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;margin-bottom:28px;">
+                <tr>
+                  <td style="background:#1E3A5F;padding:12px 20px;">
+                    <p style="margin:0;font-size:12px;font-weight:600;color:#a8c4e0;letter-spacing:2px;text-transform:uppercase;">Booking Details</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:20px;">
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Booking Reference</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:15px;color:#1E3A5F;">{{booking_ref}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Check-in Date</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{check_in_date_fmt}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Check-out Date</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{check_out_date_fmt}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:10px 0 0;">
+                          <span style="font-size:13px;color:#888;">Total Paid</span>
+                        </td>
+                        <td style="padding:10px 0 0;text-align:right;">
+                          <strong style="font-size:16px;color:#E8651A;">{{total_amount_fmt}}</strong>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Pre check-in tip -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:#fffbf5;border-left:4px solid #E8651A;border-radius:0 6px 6px 0;margin-bottom:32px;">
+                <tr>
+                  <td style="padding:16px 20px;">
+                    <p style="margin:0;font-size:13px;color:#7a4a00;line-height:1.6;">
+                      <strong>Tip:</strong> Save time at the front desk! Complete your <strong>Online Pre-Check-In</strong> before arrival by visiting our website and entering your booking reference.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:0 0 6px;font-size:14px;color:#4a4a4a;line-height:1.6;">
+                If you have any questions or need to make changes to your booking, please contact our front desk team.
+              </p>
+              <p style="margin:0;font-size:14px;color:#4a4a4a;">We look forward to seeing you soon!</p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#1E3A5F;padding:24px 40px;text-align:center;">
+              <p style="margin:0 0 4px;font-size:13px;font-weight:600;color:#ffffff;">Hako Village</p>
+              <p style="margin:0 0 4px;font-size:12px;color:#a8c4e0;">Educity, Iskandar Puteri, 79250 Johor Bahru, Johor</p>
+              <p style="margin:0;font-size:12px;color:#a8c4e0;">&#9993; reservations@hako-village.com &nbsp;|&nbsp; &#9742; +607-000 0000</p>
+              <p style="margin:12px 0 0;font-size:11px;color:#6a8aaa;">This is an automated email. Please do not reply directly to this message.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

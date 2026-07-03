@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(curl -s -b /tmp/hako_cookies.txt -c /tmp/hako_cookies.txt http://127.0.0.1:8000/booking?room=standard-queen)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}\\\\n' -b /tmp/hako_cookies.txt -c /tmp/hako_cookies.txt http://127.0.0.1:8000/account/profile)",
+      "Bash(curl -s -b /tmp/hako_cookies.txt -c /tmp/hako_cookies.txt http://127.0.0.1:8000/account/profile)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} -> \" -i http://127.0.0.1:8000/account/profile)",
+      "Bash(curl -s -I http://127.0.0.1:8000/account/profile)",
+      "Bash(php artisan tinker '--execute= *)",
+      "Bash(curl -s -b /tmp/hako_cookies2.txt http://127.0.0.1:8000/account/bookings -o /tmp/bookings_page.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -b /tmp/hako_cookies2.txt http://127.0.0.1:8000/account/profile -o /tmp/profile_page.html)",
+      "Bash(rm -f /tmp/hako_cookies2.txt /tmp/login_page.html /tmp/after_login.html /tmp/bookings_page.html /tmp/profile_page.html)",
+      "Bash(php -l \"d:\\\\laragon\\\\www\\\\HakoStay\\\\app\\\\Http\\\\Controllers\\\\BookingController.php\")"
+    ]
+  }
+}

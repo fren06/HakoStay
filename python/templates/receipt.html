@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Receipt | Hako Village</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f6f9;font-family:'Segoe UI',Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f9;padding:32px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:#1E3A5F;padding:32px 40px;text-align:center;">
+              <p style="margin:0;font-size:11px;color:#a8c4e0;letter-spacing:3px;text-transform:uppercase;">Hako Village, Educity</p>
+              <h1 style="margin:8px 0 0;font-size:28px;font-weight:700;color:#ffffff;letter-spacing:1px;">Hako Village</h1>
+              <div style="width:40px;height:3px;background:#E8651A;margin:12px auto 0;"></div>
+            </td>
+          </tr>
+
+          <!-- Receipt badge -->
+          <tr>
+            <td style="background:#27ae60;padding:14px 40px;text-align:center;">
+              <p style="margin:0;font-size:13px;font-weight:600;color:#ffffff;letter-spacing:1px;text-transform:uppercase;">
+                &#10003;&nbsp; Payment Received
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px 40px 32px;">
+              <p style="margin:0 0 8px;font-size:16px;color:#4a4a4a;">Dear <strong style="color:#1E3A5F;">{{guest_name}}</strong>,</p>
+              <p style="margin:0 0 28px;font-size:15px;color:#666;line-height:1.6;">
+                Your payment has been received and processed successfully. Please keep this receipt for your records.
+              </p>
+
+              <!-- Receipt card -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;margin-bottom:28px;">
+                <tr>
+                  <td style="background:#1E3A5F;padding:12px 20px;">
+                    <p style="margin:0;font-size:12px;font-weight:600;color:#a8c4e0;letter-spacing:2px;text-transform:uppercase;">Official Receipt</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:20px;">
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Booking Reference</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:15px;color:#1E3A5F;">{{booking_ref}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Payment Method</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{payment_method_fmt}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Payment Date &amp; Time</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{payment_date_fmt}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:14px 0 0;">
+                          <span style="font-size:14px;font-weight:600;color:#333;">Amount Paid</span>
+                        </td>
+                        <td style="padding:14px 0 0;text-align:right;">
+                          <strong style="font-size:20px;color:#E8651A;">{{amount_fmt}}</strong>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- Paid stamp -->
+                <tr>
+                  <td style="background:#f0faf4;border-top:1px solid #c3e6cb;padding:12px 20px;text-align:center;">
+                    <span style="font-size:12px;font-weight:700;color:#27ae60;letter-spacing:2px;text-transform:uppercase;">PAID IN FULL</span>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:0 0 6px;font-size:14px;color:#4a4a4a;line-height:1.6;">
+                Please keep this email as proof of payment. Present your booking reference <strong>{{booking_ref}}</strong> upon arrival at the front desk.
+              </p>
+              <p style="margin:0;font-size:14px;color:#4a4a4a;">We look forward to welcoming you to Hako Village!</p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#1E3A5F;padding:24px 40px;text-align:center;">
+              <p style="margin:0 0 4px;font-size:13px;font-weight:600;color:#ffffff;">Hako Village</p>
+              <p style="margin:0 0 4px;font-size:12px;color:#a8c4e0;">Educity, Iskandar Puteri, 79250 Johor Bahru, Johor</p>
+              <p style="margin:0;font-size:12px;color:#a8c4e0;">&#9993; reservations@hako-village.com &nbsp;|&nbsp; &#9742; +607-000 0000</p>
+              <p style="margin:12px 0 0;font-size:11px;color:#6a8aaa;">This is an automated email. Please do not reply directly to this message.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

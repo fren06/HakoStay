@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Hako Village</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f6f9;font-family:'Segoe UI',Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f9;padding:32px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:#1E3A5F;padding:36px 40px;text-align:center;">
+              <p style="margin:0;font-size:11px;color:#a8c4e0;letter-spacing:3px;text-transform:uppercase;">Hako Village, Educity</p>
+              <h1 style="margin:8px 0 0;font-size:28px;font-weight:700;color:#ffffff;letter-spacing:1px;">Hako Village</h1>
+              <div style="width:40px;height:3px;background:#E8651A;margin:14px auto;"></div>
+              <p style="margin:0;font-size:20px;color:#d0e4f7;font-weight:300;">Welcome, {{guest_name}}!</p>
+            </td>
+          </tr>
+
+          <!-- Room card -->
+          <tr>
+            <td style="background:#E8651A;padding:20px 40px;text-align:center;">
+              <p style="margin:0;font-size:12px;color:#fff3e8;letter-spacing:2px;text-transform:uppercase;">Your Room</p>
+              <p style="margin:4px 0 0;font-size:36px;font-weight:700;color:#ffffff;">{{room_number}}</p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px 40px 32px;">
+              <p style="margin:0 0 20px;font-size:15px;color:#4a4a4a;line-height:1.7;">
+                We're delighted to have you with us! Your room key has been prepared and our team is here to make your stay as comfortable as possible.
+              </p>
+
+              <!-- Stay details -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;margin-bottom:28px;">
+                <tr>
+                  <td style="background:#1E3A5F;padding:12px 20px;border-radius:8px 8px 0 0;">
+                    <p style="margin:0;font-size:12px;font-weight:600;color:#a8c4e0;letter-spacing:2px;text-transform:uppercase;">Your Stay</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:20px;">
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Booking Reference</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:15px;color:#1E3A5F;">{{booking_ref}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;">
+                          <span style="font-size:13px;color:#888;">Room Number</span>
+                        </td>
+                        <td style="padding:8px 0;border-bottom:1px solid #e8edf2;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{room_number}}</strong>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding:8px 0 0;">
+                          <span style="font-size:13px;color:#888;">Check-out Date</span>
+                        </td>
+                        <td style="padding:8px 0 0;text-align:right;">
+                          <strong style="font-size:13px;color:#333;">{{check_out_date_fmt}}</strong>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Hotel info tiles -->
+              <table width="100%" cellpadding="0" cellspacing="8" style="margin-bottom:28px;">
+                <tr>
+                  <td width="50%" style="background:#f0f4ff;border-radius:8px;padding:16px;text-align:center;">
+                    <p style="margin:0 0 6px;font-size:20px;">&#128246;</p>
+                    <p style="margin:0 0 4px;font-size:12px;font-weight:600;color:#1E3A5F;text-transform:uppercase;letter-spacing:1px;">Front Desk</p>
+                    <p style="margin:0;font-size:13px;color:#555;">24 hours &bull; Lobby Level</p>
+                  </td>
+                  <td width="8"></td>
+                  <td width="50%" style="background:#f0f4ff;border-radius:8px;padding:16px;text-align:center;">
+                    <p style="margin:0 0 6px;font-size:20px;">&#128246;</p>
+                    <p style="margin:0 0 4px;font-size:12px;font-weight:600;color:#1E3A5F;text-transform:uppercase;letter-spacing:1px;">WiFi</p>
+                    <p style="margin:0;font-size:13px;color:#555;">HakoVillage_Guest<br>Password at front desk</p>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:0;font-size:14px;color:#4a4a4a;line-height:1.7;">
+                Need anything during your stay? Our front desk team is available around the clock. We hope you have a wonderful and restful time at Hako Village.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#1E3A5F;padding:24px 40px;text-align:center;">
+              <p style="margin:0 0 4px;font-size:13px;font-weight:600;color:#ffffff;">Hako Village</p>
+              <p style="margin:0 0 4px;font-size:12px;color:#a8c4e0;">Educity, Iskandar Puteri, 79250 Johor Bahru, Johor</p>
+              <p style="margin:0;font-size:12px;color:#a8c4e0;">&#9993; reservations@hako-village.com &nbsp;|&nbsp; &#9742; +607-000 0000</p>
+              <p style="margin:12px 0 0;font-size:11px;color:#6a8aaa;">This is an automated email. Please do not reply directly to this message.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
